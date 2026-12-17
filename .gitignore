@@ -1,0 +1,20 @@
+# Never commit secrets or local tooling state
+.env
+.env.*
+.clasprc.json
+*.key
+*.pem
+credentials*.json
+service-account*.json
+
+# Lead / customer data exports
+*.csv
+*.xlsx
+data/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/

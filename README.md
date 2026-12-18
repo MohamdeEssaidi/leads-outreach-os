@@ -6,7 +6,7 @@ Scrape leads, de-duplicate them, write and review each email, send inside a safe
 
 ![Dashboard](docs/screenshots/01-dashboard.png)
 
-> All screenshots are blurred: no lead names, email addresses, API keys or tokens are shown. The full Apps Script source is in [`Code.gs`](Code.gs).
+> All screenshots are blurred: because of my lead names, email addresses. The full Apps Script source is in [`Code.gs`](Code.gs).
 
 ---
 

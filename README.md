@@ -253,4 +253,3 @@ leads-outreach-os/
 
 ---
 
-Built by **The Digiter**: automation with Google Apps Script, Make.com and n8n.

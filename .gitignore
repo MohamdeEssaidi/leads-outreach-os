@@ -1,4 +1,4 @@
-# Never commit secrets or local tooling state
+
 .env
 .env.*
 .clasprc.json

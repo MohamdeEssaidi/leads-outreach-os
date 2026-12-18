@@ -6,7 +6,7 @@ Scrape leads, de-duplicate them, write and review each email, send inside a safe
 
 ![Dashboard](docs/screenshots/01-dashboard.png)
 
-> **Status:** the Apps Script source (`Code.gs`) will be added to this repository by the owner. Until then this README documents how the system is built and used. All screenshots are blurred: no lead names, email addresses, API keys or tokens are shown.
+> All screenshots are blurred: no lead names, email addresses, API keys or tokens are shown. The full Apps Script source is in [`Code.gs`](Code.gs).
 
 ---
 
@@ -248,7 +248,7 @@ leads-outreach-os/
 ├── .gitignore
 ├── docs/
 │   └── screenshots/      # blurred screenshots used in this README
-└── Code.gs               # Apps Script source (added by the owner)
+└── Code.gs               # Apps Script source (paste into Extensions → Apps Script)
 ```
 
 ---
